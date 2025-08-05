@@ -1,0 +1,108 @@
+<div class="container">
+  <aside class="sidebar">
+    <ul>
+      <li><a href="#">Dành cho bạn</a></li>
+      <li><a href="#">Daily Deal <img src="https://burgerking.vn/skin/frontend/bk2/default/images/Hot-iconGif.gif" alt="Hot Icon" class="icon-hot"></a></li>
+      <li><a href="#">Món mới</a></li>
+      <li><a href="#">Burger Bò Nướng Whopper</a></li>
+      <li><a href="#">Burger Bò Nướng Whopper (2 miếng)</a></li>
+      <li class="active"><a href="#">Burger Bò</a></li>
+      <li><a href="#">Burger Bò (2 miếng)</a></li>
+      <li><a href="#">Burger Gà</a></li>
+      <li><a href="#">Gà Rán</a></li>
+      <li><a href="#">Món ăn kèm</a></li>
+      <li><a href="#">Thức uống</a></li>
+      <li><a href="#">Cơm Việt</a></li>
+      <li><a href="#">Món ăn kèm</a></li>
+    </ul>
+  </aside>
+
+  <main class="menu-section">
+    <div class="menu-grid">
+      <!-- Repeat Menu Items -->
+      <!-- Copy/paste thêm menu-item nếu cần -->
+      <div class="menu-item">
+        <img src="https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/c/o/combo-whopper-jr.jpg" alt="Combo Whopper Jr." />
+        <h3>Combo Whopper Jr.</h3>
+        <h2>1 Burger Bò nướng (cỡ nhỏ) + Fries (M) + 1 Đồ uống</h2>
+        <p>79.000 VND</p>
+        <button (click)="openModal('Combo Whopper Jr.', '79.000 VND', 'https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/c/o/combo-whopper-jr.jpg', 'Burger Bò Nướng Cỡ Nhỏ')"><img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Add to cart"></button>
+      </div>
+      <!-- ... các menu-item tiếp theo ... -->
+      <div class="menu-item">
+        <img src="https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/c/o/combo-burger-cheeseburger_hero.jpg" alt="Combo Cheese Burger" />
+        <h3>Combo Cheese Burger</h3>
+        <h2>Burger bò nướng phô mai +Fries (M) + 1 Đồ uống</h2>
+        <p>69.000 VND</p>
+        <button (click)="onMenuItemClick('Combo Cheese Burger.')"><img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Add to cart"></button>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/1/1/11-burger-b_-th_t-heo-x_ng-kh_i_1.jpg" alt="Single BBQ Bacon" />
+        <h3>Single BBQ Bacon Cheese Burger</h3>
+        <h2>Burger bò phô mai thịt heo xông khói</h2>
+
+        <p>69.000 VND</p>
+        <button (click)="onMenuItemClick('Single BBQ Bacon Cheese Burger.')"><img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Add to cart"></button>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/c/o/combo-burger-baconking_-1-mieng-bo.jpg" alt="Combo Single BBQ" />
+        <h3>Combo Single BBQ Bacon Cheese Burger</h3>
+        <h2>Burger bò nướng phô mai thịt xông khói + Fries (M) + Đồ uống</h2>
+        <p>89.000 VND</p>
+        <button (click)="onMenuItemClick('Combo Single BBQ Bacon Cheese Burger.')"><img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Add to cart"></button>
+      </div>
+
+      <div class="menu-item">
+        <img src="https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/1/7/17-whopper-b_-t_m-ph_-mai-c_-l_n_1_1.jpg" alt="Extreme Cheese" />
+        <h3>Extreme Cheese Burger Jr</h3>
+        <h2>Burger Bò Tắm Phô Mai (cỡ vừa)</h2>
+        <h4>    . </h4>
+        <p>69.000 VND</p>
+        <button class="add-to-cart"
+                (click)="openModal(
+   'Cheese burger',
+   '49.000 VND',
+   'https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/.../cheese_burger.jpg',
+   'Burger Bò Nướng Phô Mai'
+       )">
+          <img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Add to cart">
+        </button>
+
+      </div>
+
+      <div class="menu-item">
+        <img src="https://burgerking.vn/media/catalog/product/cache/1/small_image/316x/9df78eab33525d08d6e5fb8d27136e95/b/g/bg_cheese_burger.jpg" alt="Cheese Burger" />
+        <h3>Cheese Burger</h3>
+        <h2>Burger Bò Nướng Phô Mai</h2>
+        <h4>    . </h4>
+        <p>49.000 VND</p>
+        <button (click)="onMenuItemClick('Cheese Burger.')"><img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Add to cart"></button>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Modal Overlay -->
+<div class="modal-overlay" *ngIf="showModal" (click)="closeModal()"></div>
+
+<!-- Modal Content -->
+<div class="modal-content" *ngIf="showModal">
+  <span class="close-btn" (click)="closeModal()">&times;</span>
+  <div class="modal-body">
+    <img [src]="modalItem.img" alt="{{ modalItem.name }}">
+    <div class="modal-info">
+      <h2>{{ modalItem.name }}</h2>
+      <p>{{ modalItem.description }}</p>
+      <h3>{{ modalItem.price }}</h3>
+      <button class="order-btn">GỌI ĐẶT HÀNG - 19006960</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
